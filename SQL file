@@ -1,0 +1,18 @@
+create database AdoNetIntroHmTsk
+
+use AdoNetIntroHmTsk
+
+create table Pizzas(
+Id int primary key identity,
+Name nvarchar(50) not null,
+Price decimal(18,2) check(Price>0) not null,
+IngredientCount int
+)
+
+insert into Pizzas (Name, Price, IngredientCount)
+values 
+('Margherita', 7.50, 4),
+('Pepperoni', 9.00, 5),
+('Four Cheese', 10.50, 4),
+('Hawaiian', 9.25, 6),
+('Vegetarian', 8.75, 7);
